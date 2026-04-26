@@ -1,0 +1,15 @@
+{"timestamp": "2026-04-26T05:38:32.073442", "event": "RESET", "goal": "Build a house", "tasks": 1}
+{"timestamp": "2026-04-26T05:38:32.075240", "event": "STEP", "step": 1, "agent": "planner-ui", "action": "plan", "target": null, "reward": 0.19, "completion": 0.0, "done": false}
+{"timestamp": "2026-04-26T05:38:32.075806", "event": "STEP", "step": 2, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.584, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:39:43.905564", "event": "RESET", "goal": "Build a house", "tasks": 1}
+{"timestamp": "2026-04-26T05:39:43.931475", "event": "STEP", "step": 1, "agent": "planner-ui", "action": "plan", "target": null, "reward": 0.19, "completion": 0.0, "done": false}
+{"timestamp": "2026-04-26T05:39:43.931945", "event": "STEP", "step": 2, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.584, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:40:40.204068", "event": "RESET", "goal": "Write linear regression equation", "tasks": 1}
+{"timestamp": "2026-04-26T05:40:40.204878", "event": "STEP", "step": 1, "agent": "planner-ui", "action": "plan", "target": null, "reward": 0.19, "completion": 0.0, "done": false}
+{"timestamp": "2026-04-26T05:40:40.205616", "event": "STEP", "step": 2, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.584, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:42:43.747691", "event": "RESET", "goal": "Build a house", "tasks": 1}
+{"timestamp": "2026-04-26T05:42:43.748279", "event": "STEP", "step": 1, "agent": "planner-ui", "action": "plan", "target": null, "reward": 0.19, "completion": 0.0, "done": false}
+{"timestamp": "2026-04-26T05:42:43.748613", "event": "STEP", "step": 2, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.584, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:43:17.677169", "event": "RESET", "goal": "Build a house", "tasks": 1}
+{"timestamp": "2026-04-26T05:43:17.677962", "event": "STEP", "step": 1, "agent": "planner-ui", "action": "plan", "target": null, "reward": 0.19, "completion": 0.0, "done": false}
+{"timestamp": "2026-04-26T05:43:17.678497", "event": "STEP", "step": 2, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.584, "completion": 0.2, "done": false}

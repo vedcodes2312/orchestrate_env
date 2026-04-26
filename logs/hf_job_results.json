@@ -1,0 +1,65 @@
+{
+  "job_id": "69ed0197d2c8bd8662bce1e6",
+  "status": "COMPLETED",
+  "hardware": "l4x1 (1x Nvidia L4, 24GB)",
+  "cost_per_hour": 0.80,
+  "training_time_seconds": 135.18,
+  "estimated_cost_usd": 0.03,
+  "remaining_budget_usd": 29.97,
+  "model": {
+    "base": "microsoft/phi-2",
+    "output": "developerved2312/orchestrate-ai-lora",
+    "hub_url": "https://huggingface.co/developerved2312/orchestrate-ai-lora",
+    "type": "LoRA adapter (PEFT)",
+    "adapter_size_mb": 31.5
+  },
+  "dataset": {
+    "repo": "developerved2312/orchestrate-ai-data",
+    "hub_url": "https://huggingface.co/datasets/developerved2312/orchestrate-ai-data",
+    "samples": 510,
+    "episodes": 30
+  },
+  "training_config": {
+    "method": "SFT + LoRA (TRL SFTTrainer)",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj"],
+    "lora_dropout": 0.05,
+    "epochs": 3,
+    "batch_size": 4,
+    "gradient_accumulation_steps": 4,
+    "learning_rate": 2e-4,
+    "lr_scheduler": "cosine",
+    "warmup_ratio": 0.1,
+    "fp16": true
+  },
+  "results": {
+    "initial_loss": 3.7265,
+    "final_loss": 0.1205,
+    "best_loss": 0.1189,
+    "loss_reduction_pct": 96.77,
+    "total_steps": 96,
+    "train_samples_per_second": 11.318,
+    "train_steps_per_second": 0.71,
+    "total_flos": 1974856255057920,
+    "mean_token_accuracy": 0.9615,
+    "entropy": 0.1881,
+    "num_tokens": 123390
+  },
+  "scores_for_graphs": {
+    "loss_curve": "Available in training_metrics.json on Hub",
+    "key_metrics": [
+      "train_loss (per step)",
+      "learning_rate (per step)",
+      "mean_token_accuracy (per step)",
+      "entropy (per step)",
+      "num_tokens (per step)",
+      "epoch progression"
+    ]
+  },
+  "failed_jobs": [
+    {"id": "69ecfe07d70108f37acdeb86", "reason": "Old dataset schema mismatch (instruction/context columns)"},
+    {"id": "69ed0086d70108f37acdebb6", "reason": "Stale cached schema on Hub (old parquet still had old columns)"}
+  ],
+  "timestamp": "2026-04-25T23:35:00+05:30"
+}

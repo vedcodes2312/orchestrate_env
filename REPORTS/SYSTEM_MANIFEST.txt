@@ -1,0 +1,65 @@
+================================================================================
+ORCHESTRATE-AI: MANAGED TRAINING PIPELINE MANIFEST
+================================================================================
+Timestamp: 2026-04-25
+Status: Operational / Training Phase 1 Complete
+Project Owner: developerved2312
+--------------------------------------------------------------------------------
+
+1. PROJECT OPERATIONS & WORKFLOW
+--------------------------------
+Orchestrate-AI is a multi-agent reinforcement learning (MARL) framework designed
+for autonomous task decomposition and execution.
+
+Current Workflow:
+- DATA COLLECTION: Local simulation runs 30+ episodes using expert rule-based 
+  agents (MockPlanner, MockExecutor, MockValidator) to generate ideal 
+  trajectories for complex goals.
+- DATASET CONVERSION: Trajectories are flattened into a "text" column format:
+  ### Instruction (Goal + Role + Context) -> ### Response (Action + Target).
+- TRAINING: Supervised Fine-Tuning (SFT) using the TRL library to teach a 
+  small LLM the orchestration logic.
+
+2. MODELS & LLM ARCHITECTURE
+----------------------------
+- BASE MODEL: microsoft/phi-2 (2.7 Billion parameters). Chosen for its 
+  exceptional reasoning capabilities and low memory footprint.
+- ADAPTATION: LoRA (Low-Rank Adaptation) via the PEFT library.
+- TARGET MODULES: q_proj, k_proj, v_proj, o_proj.
+- PARAMETERS: 16 (Rank), 32 (Alpha), 0.05 (Dropout).
+- TRAINABLE PARAMS: ~31.5 MB (Adapter size), keeping memory usage minimal.
+
+3. HUGGING FACE COMPUTE UTILIZATION
+-----------------------------------
+- BACKEND: Hugging Face Managed Jobs (hf jobs uv run).
+- HARDWARE: l4x1 (1x Nvidia L4 GPU, 24GB VRAM).
+- COST EFFICIENCY: $0.80/hour rate.
+- JOB PERFORMANCE: A full 3-epoch fine-tune takes ~135 seconds.
+- BUDGET MANAGEMENT:
+    - Initial Credits: $30.00
+    - Last Job Cost: ~$0.03
+    - Estimated Remaining: $29.97 (99.9% remaining)
+    - Capacity: ~25-30 more training iterations possible under current budget.
+
+4. GENERATED OUTPUTS & ARTIFACTS
+--------------------------------
+- HF DATASET: developerved2312/orchestrate-ai-data (Expert trajectories).
+- HF MODEL: developerved2312/orchestrate-ai-lora (Trained LoRA adapter).
+- LOGS: 
+    - logs/hf_job_results.json (Metadata, costs, and job IDs).
+    - logs/training_metrics.json (Step-by-step loss, accuracy, and entropy).
+- SCRIPTS:
+    - hf_train.py (Main orchestrator for cloud training).
+    - scripts/sft_train.py (Cloud-executable UV script for HF Jobs).
+    - scripts/prompt_playground.py (Visualizer for agent communication).
+
+5. CURRENT PERFORMANCE SCORES
+-----------------------------
+- Initial Training Loss: 3.7265
+- Final Training Loss:   0.1205 (96.7% reduction)
+- Best Step Loss:        0.1189
+- Token Accuracy:        96.15% (Mean)
+
+--------------------------------------------------------------------------------
+END OF MANIFEST
+================================================================================

@@ -1,0 +1,60 @@
+{
+  "episodes": [
+    {
+      "episode_id": "f31f7141",
+      "total_reward": 5.134,
+      "steps": 17,
+      "completed_tasks": 6,
+      "total_tasks": 6,
+      "completion_ratio": 1.0
+    },
+    {
+      "episode_id": "b7725235",
+      "total_reward": 5.134,
+      "steps": 17,
+      "completed_tasks": 6,
+      "total_tasks": 6,
+      "completion_ratio": 1.0
+    },
+    {
+      "episode_id": "ab625bcf",
+      "total_reward": 5.134,
+      "steps": 17,
+      "completed_tasks": 6,
+      "total_tasks": 6,
+      "completion_ratio": 1.0
+    },
+    {
+      "episode_id": "f29618dc",
+      "total_reward": 5.134,
+      "steps": 17,
+      "completed_tasks": 6,
+      "total_tasks": 6,
+      "completion_ratio": 1.0
+    },
+    {
+      "episode_id": "c3d837d5",
+      "total_reward": 5.134,
+      "steps": 17,
+      "completed_tasks": 6,
+      "total_tasks": 6,
+      "completion_ratio": 1.0
+    },
+    {
+      "episode_id": "5ff93c7d",
+      "total_reward": 5.134,
+      "steps": 17,
+      "completed_tasks": 6,
+      "total_tasks": 6,
+      "completion_ratio": 1.0
+    }
+  ],
+  "summary": {
+    "total_episodes": 6,
+    "avg_reward": 5.134,
+    "max_reward": 5.134,
+    "min_reward": 5.134,
+    "avg_steps": 17.0,
+    "avg_completion": 1.0
+  }
+}

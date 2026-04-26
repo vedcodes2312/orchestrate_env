@@ -1,0 +1,28 @@
+name: orchestrate-env
+version: 0.1.0
+description: >
+  Multi-Agent Reinforcement Learning Orchestration Environment.
+  Agents collaborate to solve complex structured problems through
+  task decomposition, environment interaction, and reward-driven learning.
+
+environment:
+  module: orchestrate_env.server.environment
+  class: OrchestrateEnvironment
+
+models:
+  action: orchestrate_env.models.OrchestrateAction
+  observation: orchestrate_env.models.OrchestrateObservation
+  state: orchestrate_env.models.OrchestrateState
+
+server:
+  module: orchestrate_env.server.app
+  host: 0.0.0.0
+  port: 7860
+
+metadata:
+  author: Orchestrate-AI Team
+  tags:
+    - multi-agent
+    - reinforcement-learning
+    - task-orchestration
+    - openenv

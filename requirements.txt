@@ -1,0 +1,11 @@
+torch
+transformers
+peft
+gradio
+bitsandbytes
+accelerate
+datasets
+fastapi
+pydantic
+networkx
+matplotlib

@@ -1,0 +1,124 @@
+{"timestamp": "2026-04-26T05:50:23.197883", "event": "RESET", "goal": "Create a research report on theBuild a house future of agentic AI", "tasks": 1}
+{"timestamp": "2026-04-26T05:50:23.198612", "event": "STEP", "step": 1, "agent": "planner-ui", "action": "plan", "target": null, "reward": 0.19, "completion": 0.0, "done": false}
+{"timestamp": "2026-04-26T05:50:23.198815", "event": "STEP", "step": 2, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.584, "completion": 0.16666666666666666, "done": false}
+{"timestamp": "2026-04-26T05:50:23.198963", "event": "STEP", "step": 3, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.04, "completion": 0.0, "done": false}
+{"timestamp": "2026-04-26T05:50:23.199356", "event": "STEP", "step": 4, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.0, "done": false}
+{"timestamp": "2026-04-26T05:50:23.199605", "event": "STEP", "step": 5, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.604, "completion": 0.16666666666666666, "done": false}
+{"timestamp": "2026-04-26T05:50:23.199779", "event": "STEP", "step": 6, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.16666666666666666, "done": false}
+{"timestamp": "2026-04-26T05:50:23.199920", "event": "STEP", "step": 7, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.16666666666666666, "done": false}
+{"timestamp": "2026-04-26T05:50:23.200078", "event": "STEP", "step": 8, "agent": "executor-ui", "action": "execute", "target": "gather-data", "reward": 0.624, "completion": 0.3333333333333333, "done": false}
+{"timestamp": "2026-04-26T05:50:23.200314", "event": "STEP", "step": 9, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.04, "completion": 0.16666666666666666, "done": false}
+{"timestamp": "2026-04-26T05:50:23.200538", "event": "STEP", "step": 10, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.16666666666666666, "done": false}
+{"timestamp": "2026-04-26T05:50:23.200645", "event": "STEP", "step": 11, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.644, "completion": 0.3333333333333333, "done": false}
+{"timestamp": "2026-04-26T05:50:23.200734", "event": "STEP", "step": 12, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.04, "completion": 0.16666666666666666, "done": false}
+{"timestamp": "2026-04-26T05:50:23.200808", "event": "STEP", "step": 13, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.16666666666666666, "done": false}
+{"timestamp": "2026-04-26T05:50:23.200886", "event": "STEP", "step": 14, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.664, "completion": 0.3333333333333333, "done": false}
+{"timestamp": "2026-04-26T05:50:23.200961", "event": "STEP", "step": 15, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.3333333333333333, "done": false}
+{"timestamp": "2026-04-26T05:50:23.201029", "event": "STEP", "step": 16, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.3333333333333333, "done": false}
+{"timestamp": "2026-04-26T05:50:23.201117", "event": "STEP", "step": 17, "agent": "executor-ui", "action": "execute", "target": "outline", "reward": 0.6839999999999999, "completion": 0.5, "done": false}
+{"timestamp": "2026-04-26T05:50:23.201193", "event": "STEP", "step": 18, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.04, "completion": 0.3333333333333333, "done": false}
+{"timestamp": "2026-04-26T05:50:23.201257", "event": "STEP", "step": 19, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.3333333333333333, "done": false}
+{"timestamp": "2026-04-26T05:50:23.201430", "event": "STEP", "step": 20, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.704, "completion": 0.5, "done": false}
+{"timestamp": "2026-04-26T05:50:23.201585", "event": "STEP", "step": 21, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.04, "completion": 0.3333333333333333, "done": false}
+{"timestamp": "2026-04-26T05:50:23.201670", "event": "STEP", "step": 22, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.3333333333333333, "done": false}
+{"timestamp": "2026-04-26T05:50:23.201744", "event": "STEP", "step": 23, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.724, "completion": 0.5, "done": false}
+{"timestamp": "2026-04-26T05:50:23.201813", "event": "STEP", "step": 24, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.5, "done": false}
+{"timestamp": "2026-04-26T05:50:23.202057", "event": "STEP", "step": 25, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.5, "done": false}
+{"timestamp": "2026-04-26T05:50:23.202434", "event": "STEP", "step": 26, "agent": "executor-ui", "action": "execute", "target": "draft-sections", "reward": 0.744, "completion": 0.6666666666666666, "done": false}
+{"timestamp": "2026-04-26T05:50:23.202677", "event": "STEP", "step": 27, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.04, "completion": 0.5, "done": false}
+{"timestamp": "2026-04-26T05:50:23.202880", "event": "STEP", "step": 28, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.5, "done": false}
+{"timestamp": "2026-04-26T05:50:23.203098", "event": "STEP", "step": 29, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.764, "completion": 0.6666666666666666, "done": false}
+{"timestamp": "2026-04-26T05:50:23.203342", "event": "STEP", "step": 30, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.6666666666666666, "done": true}
+{"timestamp": "2026-04-26T05:50:23.204313", "event": "EPISODE_DONE", "episode_id": "9a94828f", "goal": "Create a research report on theBuild a house future of agentic AI", "total_steps": 30, "total_reward": 7.35, "cumulative_reward": 7.35, "completed_tasks": 4, "total_tasks": 6, "completion_ratio": 0.67, "agents_used": ["planner-ui", "executor-ui", "validator-ui"]}
+{"timestamp": "2026-04-26T05:51:19.192630", "event": "RESET", "goal": "Build a house", "tasks": 1}
+{"timestamp": "2026-04-26T05:51:19.193157", "event": "STEP", "step": 1, "agent": "planner-ui", "action": "plan", "target": null, "reward": 0.19, "completion": 0.0, "done": false}
+{"timestamp": "2026-04-26T05:51:19.193397", "event": "STEP", "step": 2, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.584, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:51:19.193553", "event": "STEP", "step": 3, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:51:19.193686", "event": "STEP", "step": 4, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:51:19.193828", "event": "STEP", "step": 5, "agent": "executor-ui", "action": "execute", "target": "setup", "reward": 0.604, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:51:19.193955", "event": "STEP", "step": 6, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:51:19.194074", "event": "STEP", "step": 7, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:51:19.194205", "event": "STEP", "step": 8, "agent": "executor-ui", "action": "execute", "target": "execute-core", "reward": 0.624, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:51:19.194466", "event": "STEP", "step": 9, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.04, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:51:19.194610", "event": "STEP", "step": 10, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:51:19.194744", "event": "STEP", "step": 11, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.644, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:51:19.194888", "event": "STEP", "step": 12, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:51:19.195008", "event": "STEP", "step": 13, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:51:19.195135", "event": "STEP", "step": 14, "agent": "executor-ui", "action": "execute", "target": "verify", "reward": 0.664, "completion": 0.8, "done": false}
+{"timestamp": "2026-04-26T05:51:19.195254", "event": "STEP", "step": 15, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.8, "done": false}
+{"timestamp": "2026-04-26T05:51:19.195366", "event": "STEP", "step": 16, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.8, "done": false}
+{"timestamp": "2026-04-26T05:51:19.195490", "event": "STEP", "step": 17, "agent": "executor-ui", "action": "execute", "target": "submit-final", "reward": 1.684, "completion": 1.0, "done": true}
+{"timestamp": "2026-04-26T05:51:19.195688", "event": "EPISODE_DONE", "episode_id": "1caa577b", "goal": "Build a house", "total_steps": 17, "total_reward": 5.294, "cumulative_reward": 5.294, "completed_tasks": 5, "total_tasks": 5, "completion_ratio": 1.0, "agents_used": ["planner-ui", "executor-ui", "validator-ui"]}
+{"timestamp": "2026-04-26T05:52:21.263030", "event": "RESET", "goal": "Solve complex calculus problem", "tasks": 1}
+{"timestamp": "2026-04-26T05:52:21.263328", "event": "STEP", "step": 1, "agent": "planner-ui", "action": "plan", "target": null, "reward": 0.19, "completion": 0.0, "done": false}
+{"timestamp": "2026-04-26T05:52:21.263614", "event": "STEP", "step": 2, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.584, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:52:21.263802", "event": "STEP", "step": 3, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:52:21.263902", "event": "STEP", "step": 4, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:52:21.264004", "event": "STEP", "step": 5, "agent": "executor-ui", "action": "execute", "target": "define-vars", "reward": 0.604, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:52:21.264091", "event": "STEP", "step": 6, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:52:21.264167", "event": "STEP", "step": 7, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:52:21.264247", "event": "STEP", "step": 8, "agent": "executor-ui", "action": "execute", "target": "write-formula", "reward": 0.624, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:52:21.264324", "event": "STEP", "step": 9, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:52:21.264397", "event": "STEP", "step": 10, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:52:21.264488", "event": "STEP", "step": 11, "agent": "executor-ui", "action": "execute", "target": "validate-math", "reward": 0.644, "completion": 0.8, "done": false}
+{"timestamp": "2026-04-26T05:52:21.264570", "event": "STEP", "step": 12, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.8, "done": false}
+{"timestamp": "2026-04-26T05:52:21.264648", "event": "STEP", "step": 13, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.8, "done": false}
+{"timestamp": "2026-04-26T05:52:21.264727", "event": "STEP", "step": 14, "agent": "executor-ui", "action": "execute", "target": "synthesize-result", "reward": 1.664, "completion": 1.0, "done": true}
+{"timestamp": "2026-04-26T05:52:21.264855", "event": "EPISODE_DONE", "episode_id": "fb9ea9db", "goal": "Solve complex calculus problem", "total_steps": 14, "total_reward": 4.59, "cumulative_reward": 4.59, "completed_tasks": 5, "total_tasks": 5, "completion_ratio": 1.0, "agents_used": ["planner-ui", "executor-ui", "validator-ui"]}
+{"timestamp": "2026-04-26T05:52:57.886328", "event": "RESET", "goal": "Calculate the last digit of Pi", "tasks": 1}
+{"timestamp": "2026-04-26T05:52:57.886773", "event": "STEP", "step": 1, "agent": "planner-ui", "action": "plan", "target": null, "reward": 0.19, "completion": 0.0, "done": false}
+{"timestamp": "2026-04-26T05:52:57.887009", "event": "STEP", "step": 2, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.584, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:52:57.887198", "event": "STEP", "step": 3, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:52:57.887399", "event": "STEP", "step": 4, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:52:57.887650", "event": "STEP", "step": 5, "agent": "executor-ui", "action": "execute", "target": "define-vars", "reward": 0.604, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:52:57.887884", "event": "STEP", "step": 6, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:52:57.888187", "event": "STEP", "step": 7, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:52:57.889479", "event": "STEP", "step": 8, "agent": "executor-ui", "action": "execute", "target": "write-formula", "reward": 0.624, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:52:57.889740", "event": "STEP", "step": 9, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.04, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:52:57.889930", "event": "STEP", "step": 10, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:52:57.890119", "event": "STEP", "step": 11, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.644, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:52:57.890301", "event": "STEP", "step": 12, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.04, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:52:57.890674", "event": "STEP", "step": 13, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:52:57.890898", "event": "STEP", "step": 14, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.664, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:52:57.891156", "event": "STEP", "step": 15, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:52:57.891646", "event": "STEP", "step": 16, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:52:57.891841", "event": "STEP", "step": 17, "agent": "executor-ui", "action": "execute", "target": "validate-math", "reward": 0.6839999999999999, "completion": 0.8, "done": false}
+{"timestamp": "2026-04-26T05:52:57.892225", "event": "STEP", "step": 18, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.8, "done": false}
+{"timestamp": "2026-04-26T05:52:57.892407", "event": "STEP", "step": 19, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.8, "done": false}
+{"timestamp": "2026-04-26T05:52:57.892940", "event": "STEP", "step": 20, "agent": "executor-ui", "action": "execute", "target": "synthesize-result", "reward": 1.704, "completion": 1.0, "done": true}
+{"timestamp": "2026-04-26T05:52:57.893116", "event": "EPISODE_DONE", "episode_id": "64bda84a", "goal": "Calculate the last digit of Pi", "total_steps": 20, "total_reward": 6.018, "cumulative_reward": 6.018, "completed_tasks": 5, "total_tasks": 5, "completion_ratio": 1.0, "agents_used": ["planner-ui", "executor-ui", "validator-ui"]}
+{"timestamp": "2026-04-26T05:54:00.208888", "event": "RESET", "goal": "Prove 1+1=3", "tasks": 1}
+{"timestamp": "2026-04-26T05:54:00.209205", "event": "STEP", "step": 1, "agent": "planner-ui", "action": "plan", "target": null, "reward": 0.19, "completion": 0.0, "done": false}
+{"timestamp": "2026-04-26T05:54:00.209335", "event": "STEP", "step": 2, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.584, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:54:00.209432", "event": "STEP", "step": 3, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:54:00.209509", "event": "STEP", "step": 4, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:54:00.209588", "event": "STEP", "step": 5, "agent": "executor-ui", "action": "execute", "target": "setup", "reward": 0.604, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:54:00.209660", "event": "STEP", "step": 6, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:54:00.209726", "event": "STEP", "step": 7, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:54:00.209798", "event": "STEP", "step": 8, "agent": "executor-ui", "action": "execute", "target": "execute-core", "reward": 0.624, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:54:00.209869", "event": "STEP", "step": 9, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:54:00.209934", "event": "STEP", "step": 10, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:54:00.210005", "event": "STEP", "step": 11, "agent": "executor-ui", "action": "execute", "target": "verify", "reward": 0.644, "completion": 0.8, "done": false}
+{"timestamp": "2026-04-26T05:54:00.210075", "event": "STEP", "step": 12, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.8, "done": false}
+{"timestamp": "2026-04-26T05:54:00.210140", "event": "STEP", "step": 13, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.8, "done": false}
+{"timestamp": "2026-04-26T05:54:00.210217", "event": "STEP", "step": 14, "agent": "executor-ui", "action": "execute", "target": "submit-final", "reward": 1.664, "completion": 1.0, "done": true}
+{"timestamp": "2026-04-26T05:54:00.210341", "event": "EPISODE_DONE", "episode_id": "1722583f", "goal": "Prove 1+1=3", "total_steps": 14, "total_reward": 4.59, "cumulative_reward": 4.59, "completed_tasks": 5, "total_tasks": 5, "completion_ratio": 1.0, "agents_used": ["planner-ui", "executor-ui", "validator-ui"]}
+{"timestamp": "2026-04-26T05:55:30.246402", "event": "RESET", "goal": "Build a house", "tasks": 1}
+{"timestamp": "2026-04-26T05:55:30.246845", "event": "STEP", "step": 1, "agent": "planner-ui", "action": "plan", "target": null, "reward": 0.19, "completion": 0.0, "done": false}
+{"timestamp": "2026-04-26T05:55:30.247112", "event": "STEP", "step": 2, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.584, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:55:30.247299", "event": "STEP", "step": 3, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:55:30.247448", "event": "STEP", "step": 4, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.2, "done": false}
+{"timestamp": "2026-04-26T05:55:30.247605", "event": "STEP", "step": 5, "agent": "executor-ui", "action": "execute", "target": "setup", "reward": 0.604, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:55:30.247748", "event": "STEP", "step": 6, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:55:30.247878", "event": "STEP", "step": 7, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:55:30.248018", "event": "STEP", "step": 8, "agent": "executor-ui", "action": "execute", "target": "execute-core", "reward": 0.624, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:55:30.248179", "event": "STEP", "step": 9, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.04, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:55:30.248319", "event": "STEP", "step": 10, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.4, "done": false}
+{"timestamp": "2026-04-26T05:55:30.248457", "event": "STEP", "step": 11, "agent": "executor-ui", "action": "execute", "target": "analyze-goal", "reward": 0.644, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:55:30.248604", "event": "STEP", "step": 12, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:55:30.248741", "event": "STEP", "step": 13, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.6, "done": false}
+{"timestamp": "2026-04-26T05:55:30.248880", "event": "STEP", "step": 14, "agent": "executor-ui", "action": "execute", "target": "verify", "reward": 0.664, "completion": 0.8, "done": false}
+{"timestamp": "2026-04-26T05:55:30.249019", "event": "STEP", "step": 15, "agent": "validator-ui", "action": "validate", "target": "analyze-goal", "reward": 0.09000000000000001, "completion": 0.8, "done": false}
+{"timestamp": "2026-04-26T05:55:30.249155", "event": "STEP", "step": 16, "agent": "planner-ui", "action": "skip", "target": null, "reward": -0.02, "completion": 0.8, "done": false}
+{"timestamp": "2026-04-26T05:55:30.249290", "event": "STEP", "step": 17, "agent": "executor-ui", "action": "execute", "target": "submit-final", "reward": 1.684, "completion": 1.0, "done": true}
+{"timestamp": "2026-04-26T05:55:30.249471", "event": "EPISODE_DONE", "episode_id": "d2d3dcfb", "goal": "Build a house", "total_steps": 17, "total_reward": 5.294, "cumulative_reward": 5.294, "completed_tasks": 5, "total_tasks": 5, "completion_ratio": 1.0, "agents_used": ["planner-ui", "executor-ui", "validator-ui"]}
