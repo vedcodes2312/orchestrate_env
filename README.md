@@ -102,8 +102,8 @@ We validated the model by comparing it against a "David vs. Goliath" baseline. W
 
 ## [8] Deployment
 The environment is live and accessible via Hugging Face:
-*   **Environment Server**: `[Placeholder: Link to HF Space]`
-*   **Gradio Dashboard**: `https://developerved2312-orchestrate-env.hf.space/`
+*   **Environment Server**: https://huggingface.co/spaces/developerved2312/orchestrate_env
+*   **Gradio Dashboard**: https://developerved2312-orchestrate-env.hf.space/
 
 To run locally:
 ```bash
@@ -114,10 +114,8 @@ python scripts/run_ui.py
 ---
 
 ## [9] Demo & Resources
-*   **Demo Video**: `[Placeholder: YouTube Link]`
-*   **Technical Writeup**: `[Placeholder: Blog Link]`
-*   **Presentation Slides**: `[Placeholder: Slides Link]`
-
+*   **Colab Notebook**: https://colab.research.google.com/drive/1U3Z_zXmaHVAxPq7ZFL3nicLFNiMlyMHb?usp=sharing
+*   **Technical Writeup**: https://huggingface.co/spaces/developerved2312/orchestrate_env/blob/main/blog.md
 ---
 
 ## [10] Why This Matters
@@ -125,4 +123,3 @@ As AI shifts from "Chatbots" to "Agents," we need models that can act as reliabl
 
 ---
 *Created by Team Gradient at Meta x Pytorch OpenEnv Hackathon 2026*
-Gradient at Meta x Pytorch OpenEnv Hackathon 2026*
